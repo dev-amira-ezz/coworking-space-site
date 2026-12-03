@@ -6,19 +6,19 @@ body {
   background-color: whitesmoke;
 }
 
+/* Header styling */
 header {
   background-color: #292929;
   color: whitesmoke;
   display: flex;
   gap: 10px;
   margin: auto;
-  padding: 20ppx;
   align-items: center;
 }
 
 .logo {
   font-size: 1.25rem;
-  padding-left: 10px;
+  padding-left: 20px;
 }
 
 .pin-img {
@@ -28,5 +28,63 @@ header {
 .burger-img {
   width: 24px;
   margin-left: auto;
-  padding-right: 10px;
+  padding-right: 20px;
+}
+
+h1 {
+  font-weight: 400;
+  font-size: 2.5rem;
+  margin: 10px;
+}
+
+figure {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  margin: auto;
+}
+
+figcaption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 10px;
+  gap: 20px;
+}
+
+.hygge {
+  position: relative;
+}
+
+.exclusive {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: #cd6858;
+  color: whitesmoke;
+  padding: 10px 20px;
+  margin: 0;
+}
+
+button {
+  color: whitesmoke;
+  background-color: #cd6858;
+  font-weight: 700;
+  padding: 10px 20px;
+}
+
+.chat {
+  border-radius: 50%;
+  display: flex;
+  padding: 5px;
+  background-color: #dda15e;
+  position: fixed;
+  bottom: 0;
+  right: 0;
+  margin-right: 10px;
+  border: none;
+}
+
+.chat-icon {
+  width: 20px;
 }
