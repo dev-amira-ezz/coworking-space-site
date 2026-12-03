@@ -10,7 +10,7 @@ Created by Amira Ezz, a web developer.
 
 ## Live Demo
 
-[See a live demo here]()
+[See a live demo here](https://dev-amira-ezz.github.io/coworking-space-site/)
 
 ## About Scrimba
 
