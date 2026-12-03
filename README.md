@@ -1,3 +1,17 @@
+# Coworking Space Site
+
+## About Project
+
+This project is a part of the [Scrimba full stack career path](https://scrimba.com/fullstack-path-c0fullstack?via=u418292a).
+
+## Author
+
+Created by Amira Ezz, a web developer.
+
+## Live Demo
+
+[See a live demo here]()
+
 ## About Scrimba
 
 At Scrimba our goal is to create the best possible coding school at the cost of a gym membership! 💜
